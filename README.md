@@ -15,6 +15,6 @@ A high-performance asynchronous SSH honeypot built in **C# (.NET)** designed to 
 
 ## 📈 How to Run
 1. Ensure you have the [.NET SDK](https://dotnet.microsoft.com/download) installed.
-2. Clone the repo: `git clone <your-repo-link>`
+2. Clone the repo: `git clone https://github.com/anaghwadhwa123/ssh-honeypot.git`
 3. Run the application: `dotnet run`
 4. Test the connection from a separate terminal: `ssh admin@127.0.0.1 -p 2222`

@@ -1,0 +1,10 @@
+# .NET Core / Visual Studio files
+bin/
+obj/
+.vscode/
+
+# Project-specific logs
+honeypot_log.txt
+
+# Mac system files
+.DS_Store
